@@ -1,0 +1,16 @@
+# CEO: copy to local.properties (gitignored) and fill in real values
+sdk.dir=/Users/YOUR_NAME/Library/Android/sdk
+
+# Supabase
+SUPABASE_URL=https://YOUR_PROJECT.supabase.co
+SUPABASE_ANON_KEY=YOUR_ANON_KEY
+
+# OAuth
+GOOGLE_WEB_CLIENT_ID=YOUR_WEB_CLIENT_ID.apps.googleusercontent.com
+KAKAO_NATIVE_APP_KEY=YOUR_KAKAO_KEY
+
+# Edge Functions
+PURCHASE_VERIFY_FUNCTION=purchase-verify
+
+# Sentry (optional)
+SENTRY_DSN=

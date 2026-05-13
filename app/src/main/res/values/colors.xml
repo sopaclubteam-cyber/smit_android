@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SMIT brand palette — 다크모드 중심 -->
+    <color name="smit_charcoal">#1A1A1A</color>
+    <color name="smit_charcoal_deep">#111111</color>
+    <color name="smit_mint">#3DDC97</color>
+    <color name="smit_cream">#F5F0E8</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
